@@ -1,16 +1,2 @@
-haha hi I deleted my own readme so I'm making a new one but here's a short intro. AGAIN. 
-
-I'm reign / ien. close ppl can call me rei 
-
-I'm ftm. trans. and pansexual. yay
-
-⠀⠀ ⠀⠀⠀dry but⠀I'm friendly and awesome 
-<img width="600" height="420" alt="1000378217" src="https://github.com/user-attachments/assets/92601059-18f1-4ab4-ac44-bd0f2164f388" />
-
-friend appreciation❤️‍🩹
-hi 6ums
-hi jinex5
-hi sweet-shot4
-hi 3SS
-
-I'm the oldest brother in 6ums & sweetshot4🙄
+<img width="736" height="403" alt="1000384202" src="https://github.com/user-attachments/assets/8fca2c43-3d8d-4e0a-83f1-26cece9090fe" />
+⠀⠀ ⠀⠀⠀⠀ㅤ‍‍ ‍‍ ִㅤ𓈒      っ⠀࣪     ◟     ᨦ  ☁️  ᨩㅤ۫       𓄹    ˖ㅤ      still⠀⠀in⠀⠀wip ૮(ˊ ᵔ ˋ)აㅤ
